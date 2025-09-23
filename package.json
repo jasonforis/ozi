@@ -1,0 +1,31 @@
+{
+  "name": "ozi-image-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for AI image generation using OpenRouter and Gemini",
+  "main": "ozi_bot_local.js",
+  "scripts": {
+    "start": "node ozi_bot_local.js",
+    "test": "node test_openrouter_image_gen.js",
+    "dev": "nodemon ozi_bot_local.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "ai",
+    "image-generation",
+    "openrouter",
+    "gemini"
+  ],
+  "author": "OZI Team",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
